@@ -50,7 +50,7 @@ A full-stack, role-based placement management application designed to manage stu
 - SQLite database with SQLAlchemy
 - Frontend and backend integration
 
-🔗 **Repository:** [View Project](#)
+🔗 **Repository:** [View Project](https://github.com/LittleSan2211/Placement-Portal-cell)
 
 ---
 
@@ -71,14 +71,14 @@ A role-based web application for managing trekking activities, staff, treks, boo
 - Search and filtering
 - Role-based access and management workflows
 
-🔗 **Repository:** [View Project](#)
+🔗 **Repository:** [View Project](https://github.com/LittleSan2211/Trekking-management-System)
 
 ---
 
 ### 📊 Data Analytics Project
 A data analysis project focused on exploring datasets, extracting insights, and presenting meaningful findings using Python-based data analysis tools.
 
-🔗 **Repository:** [View Project](#)
+🔗 **Repository:** [View Project](https://github.com/LittleSan2211/Healthcare-data-analysis)
 
 ---
 
@@ -116,7 +116,7 @@ The project aims to explore how machine learning and data analytics can support 
 
 **Languages**
 - Python
-- C++
+- C++ (Learning Phase)
 - Java
 - JavaScript
 - SQL
@@ -135,6 +135,9 @@ The project aims to explore how machine learning and data analytics can support 
 - Vue.js
 - Jinja2
 - REST APIs
+- Authentication & Authorization
+- Celery & Celery Beat
+- JWT Authentication
 
 **Databases & Tools**
 - SQLite
